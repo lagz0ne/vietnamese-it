@@ -7,15 +7,18 @@ description: Write or review Vietnamese that people read in a software product a
 
 A Vietnamese sentence carries information in a different way from an English one. A sentence built the English way can be correct and still be one that nobody writes. Rules taken from English writing standards ask for the English way: name the actor, use the active voice, give each English word a translated word. In the judged pairs behind this file, text written that way never won.
 
-Where the habits come from: one product team (a recruitment platform), December 2026. A native Vietnamese product owner judged 11 batches, item by item. Some items were blind picks between candidates. Some were whole passages from a fresh agent that had only the project version of this file. In the last test, 9 of 10 new passages passed and none failed. This neutral version has the same habits; it was not tested again.
+Where the habits come from: one product team (a recruitment platform), December 2026. A native Vietnamese product owner judged 13 batches, item by item. Some items were blind picks between candidates. Some were whole passages from a fresh agent that had only the project version of this file. In the test of the nine habits, 9 of 10 new passages passed and none failed.
+
+Then the file was used. An agent with this neutral version reviewed the app copy of a second product and made 186 fixes. Another agent fixed 49 names of UI parts in the first product. The judge saw 14 of those fixes blind, old text against new: the new text won 10, the old text won 0, both passed 1, and no text passed 3. The fixes made the text 13% to 25% longer; longer was not what lost. Those verdicts are in this file now. In the test after that, a fresh agent with the project version wrote 10 short app texts and all 10 passed; it reviewed 20 old texts, changed none of the 10 good ones, and the judge passed 9 of its 10 fixes of the bad ones. This neutral version has the same habits; as a whole file it was not tested again.
 
 How to read the examples: ✗ lost. ✓ won. "Judge:" marks the words of the judge. "Reading:" marks a guess of the author of this file; treat it as a guess. `{product}` stands for the name of the product. The names of the product, of people and of machines were taken out of the examples. The examples keep the other words of that one product. Your product has its own words (see "Use it in your project").
 
 ## How to write
 
 1. Know what happens in the product, and where the text stands: the line before, the heading, the page, the screen, the step in the flow. Text written from the words of a brief, and not from the event, came out obscure (Judge: "tối nghĩa"; "thiếu ngữ cảnh nên khó viết").
+   Then read the word list of the project for this kind of text (see "Use it in your project"). One thing has one word, and that word comes from the list, not from you (Judge: a word for a thing needs consistency, so it comes from a glossary). In the review of the second product, five fixes used the usual word where the project had its own word, and the tests of the project refused them.
 2. Know what the reader needs at this point. Do not state the obvious: not what a button does, not what the screen already shows. A note beside a control says the outcome of the feature in the flow. When nothing is needed, write nothing.
-3. Ask how a Vietnamese person in that job writes this kind of text. Write that. Do not translate an English sentence, also not one in your head.
+3. Ask how a Vietnamese person in that job writes this kind of text. Write that. Do not translate an English sentence, also not one in your head. An English brief or source string can be badly worded too (Judge, on three source strings: "english one is also actually very bad"; a little rude; a short English phrase does not carry its context). Take the fact from it, not the shape.
 4. Check the nine habits.
 5. Read it a second time, as the reader, one sentence at a time, and the last sentence twice: most marked sentences were the last one of a passage. Ask of each sentence:
    - Does the context, the logic or the screen already give this? Cut it. (habit 3)
@@ -23,7 +26,9 @@ How to read the examples: ✗ lost. ✓ won. "Judge:" marks the words of the jud
    - Is there "một" where English has "a"? Is there "vẫn" for a thing that nothing changed? Cut it. (habit 3)
    - Can it be read a second way? Change the word. (habit 8)
    - Does it tell what follows an action? Mark it with "sẽ". Is it a must or a choice? Say it that strong. (habit 7)
-   - Does it point at a party with "bên kia", "nó" or "chúng"? Name the party. (habit 9)
+   - Does it point at a party or a thing with "bên kia", "nó" or "chúng"? Name it, or leave the object out. (habit 9)
+   - Is a short word standing where the full word is the usual one ("hiện", "kiểm", "hộp")? Write the full word. (habit 4)
+   - Does a thing "nói" something, or does a verb stand as the subject? That is the English shape. (habits 1 and 4)
    - Is each fact still there?
 
 ## The nine habits
@@ -40,6 +45,11 @@ Start with what the sentence is about. That is usually the thing, not the person
 - ✓ Mỗi số điện thoại chỉ đăng ký được một tài khoản.
 - ✗ {product} mở lại đăng tin mới khi khoản quá hạn đã được ghi nhận thanh toán.
 - ✓ Judge: Trong trường hợp quá hạn thanh toán, chức năng đăng tin mới sẽ bị tạm khóa.
+- ✗ Đóng vẫn giữ góp ý. ✓ Góp ý sẽ được giữ lại khi đóng. (A hint beside the button "Đóng". A bare verb as the subject is the English "Closing keeps ...". The thing is the topic, and the action becomes "khi đóng".)
+
+A label with a count is the other way round: the state comes first. When the thing comes first, the verb needs "được".
+
+- ✓ Đã chọn 3 tệp ✗ 3 tệp đã chọn (Judge: the second lacks "được": "3 tệp đã được chọn".)
 
 ### 2. No actor when the reader does not need one
 
@@ -90,6 +100,7 @@ Do not say what did not change. And no "một" for the English "a":
 - ✗ Đánh giá vẫn được công bố. {reporter} nhận lý do và vẫn có thể gửi một phản hồi. (A note under the choice "Giữ nguyên". Judge: "một" is implied, like "a" and "one": nobody says it. And "vẫn" tells a continuation that is implied: nothing was done to change the thing, so of course it goes on. It describes the obvious.)
 - ✓ Lý do sẽ được gửi đến {reporter}. {reporter} có thể gửi phản hồi cho đánh giá. (The first sentence is gone too: under "Giữ nguyên", the reader knows that the review stays.)
 - "một" stays when the number is the news: ✓ Bạn chỉ có thể gửi một phản hồi.
+- "vẫn" stays when it is the news: ✓ Tải lại trang để tiếp tục. Nếu vẫn lỗi, vui lòng gửi mã lỗi cho chúng tôi. (The error is still there after the reload. It beat "Nếu lỗi còn, gửi mã lỗi cho chúng tôi.")
 - "vẫn" stays when a change makes the reader expect the opposite: ✓ Đánh giá bị ẩn sẽ không được tính vào điểm trung bình, nhưng vẫn được lưu trong lịch sử. ✓ Judge: Các tin tuyển dụng đang mở sẽ vẫn tiếp tục được hiển thị. (after "chức năng đăng tin mới sẽ bị tạm khóa")
 
 Say the state. Let the reader take the result from it. Add the result only when the state alone does not answer the question of the reader.
@@ -113,6 +124,16 @@ Write the word, and the group of words, that people in the field write. Not a pa
 - ✗ cập nhật đến bạn thông tin việc làm ✓ báo cho bạn khi có thông tin mới về việc làm
 - ✗ đưa giấy tờ, chờ điện thoại ✓ nộp hồ sơ, chờ được gọi đi làm
 - ✗ hiện ✓ hiển thị
+- ✗ Kết quả hiện khi lần gọi xong. ✗ Kết quả sẽ hiện khi lần gọi xong. ✓ Kết quả sẽ hiển thị khi lần gọi kết thúc. ("sẽ" alone was not enough; the full words won.)
+- ✗ Chưa kiểm ✓ Chưa kiểm tra (a status chip: the full word won also where space is small)
+- ✗ Hộp tin đã thay đổi ✓ Hộp thoại tin đã thay đổi (the name of a UI part)
+- ✗ Bạn không xem được dự án này ✓ Bạn không có quyền xem dự án này (the title of an error page: an access error names the right, "không có quyền" + verb)
+- ✗ Không có gì khớp ✓ Không có kết quả phù hợp (a filter that finds nothing: the phrase that apps use won over plain speech)
+
+A thing does not "nói". That is the English "the card says".
+
+- ✗ Thẻ bị từ chối nói lý do và cách sửa, và không còn nút Tạo. ✗ Thẻ bị từ chối cho biết lý do và cách sửa, và không còn nút Tạo. (None picked. Judge: not "say", it should be "state"; and "has no button" should tell that the button will be hidden.) The judge gave no Vietnamese wording. Reading: "nêu lý do".
+- ✓ Nút "Gửi lại đề xuất" sẽ hiển thị sau khi hồ sơ thầu được sửa. (A later note of the same kind that passed: the button is the topic, and the sentence tells when it will show.)
 - ✗ Trang bạn mở không có ✓ Trang này không tồn tại; không có quyền xem
 - ✗ ngừng nhận người ✓ Tin tuyển dụng đã đóng: the state has a usual name
 - ✗ trang không cho biết số điện thoại hay mã PIN bị sai (Judge: not "không cho biết" but "không làm lộ". The word carries the purpose: it is about a leak.)
@@ -204,8 +225,14 @@ Force. Say a must as a must, and a choice as a choice.
 - ✓ Ứng viên sẽ phải nhập đúng số điện thoại này để mở đường dẫn. (Judge: "sẽ phải", because the must is about a time that has not come yet.)
 - ✗ Chưa có đường dẫn nào. Mỗi ứng viên cần một đường dẫn riêng.
 - ✓ Chưa có đường dẫn nào. Vui lòng tạo một đường dẫn riêng cho mỗi ứng viên. (Reading: what the reader has to do is said as a request to the reader, not as a general fact with "cần".)
+- ✗ Không có kết nối. Kiểm tra mạng. ✗ Không có kết nối. Hãy kiểm tra mạng. ✓ Không có kết nối. Vui lòng kiểm tra mạng. (A request in an error is "Vui lòng", not the bare verb and not "Hãy". In the review of the second product, agents with this file wrote "Vui lòng" in 13 errors and "Hãy" in 9.)
 - ✓ Khi rút, đối tác phải chọn một trong ba lý do: ...
 - ✓ Bạn có thể mời người khác thay thế trước ngày đánh giá. (It beat "Vui lòng mời người khác ...". Reading: to invite another person is a choice, so "có thể" and not an order.)
+
+A short label that tells a result did not pass with "sẽ" and did not pass without it:
+
+- ✗ Chỉ bạn thấy ✗ Chỉ bạn sẽ thấy (A note under the place where a file is dropped; no pick. Judge: a short paraphrase of the English does not fit, because the context is not clear. Vietnamese usually says "đây là <something> riêng của bạn", or something else that implies the result.)
+- ✓ Ghi chú này chỉ hiển thị với các tài khoản thuộc đối tác của bạn. (A later note of the same kind that passed: the thing is named, and who sees it is a state.)
 
 ### 8. One reading only
 
@@ -215,6 +242,10 @@ Vietnamese words do not change form, and the small words carry several meanings:
 - ✗ Hồ sơ chưa gửi lần này vẫn gửi được đến hết hạn 20/12/2026. (Judge: "tối nghĩa")
 - ✗ tài khoản chính của đối tác mới (Judge: "mới" is not clear.) ✓ đối tác vừa được tạo
 - ✗ {reporter} sẽ nhận được lý do và vẫn được gửi một phản hồi cho đánh giá. (Reading: beside "nhận được", "vẫn được gửi" reads as "is still sent".)
+
+A word for time can name a point or a span. "giờ" is the clock time and also a window of one hour:
+
+- ✗ Bạn đã gửi quá nhiều báo cáo trong giờ này. Vui lòng gửi lại sau {time}. (Judge: the sentence describes a time window. The two units differ a little, and one word cannot serve both, because that confuses. It is like percentage and percentage point.) Reading: name the window with its own word, as in "trong 1 giờ qua" or "khung giờ này", and keep "giờ" for the clock time.
 
 "được" + verb for a right won where it has one reading: ✓ Ứng viên được rút lại đồng ý bất cứ lúc nào ... ✓ Đối tác chỉ được gửi tin tuyển dụng ... khi tài khoản đã được xác minh.
 
@@ -226,6 +257,11 @@ Where English says "it", "they" or "the other side", Vietnamese says the name or
 - ✓ Đánh giá chỉ được hiển thị khi bạn và đối tác đều đã gửi. (It beat "Bạn và đối tác chỉ xem được đánh giá của nhau khi cả hai đã gửi." and "Hai bên chỉ thấy đánh giá của nhau khi cả hai đã gửi.")
 - ✗ ... không còn trong hồ sơ uy tín của bên kia. ✓ ... khỏi hồ sơ uy tín của đối tác được đánh giá.
 - ✓ ... tên của đối tác đăng tin, nơi làm việc theo đúng nội dung đối tác đăng tin đã ghi, người liên hệ là tài khoản chính của đối tác đăng tin ... (The role is said three times in one sentence, and the paragraph passed.)
+
+The same for a thing. "nó" and "chúng" for a thing that has a name lost:
+
+- ✗ Không có @anh-bia. Sửa hoặc gỡ nó rồi gửi lại. ✗ Không có @anh-bia. Vui lòng sửa hoặc gỡ nó rồi gửi lại.
+- ✓ Không có @anh-bia. Vui lòng sửa hoặc gỡ @anh-bia rồi gửi lại. (Judge: the second name can also be left out, because the sentence already implies it. So: the name again, or no object. Not "nó".)
 
 ## By kind of text
 
@@ -323,7 +359,49 @@ Notes that passed or won:
 - ✓ Under a result: Kết quả đã được ghi vào hồ sơ của bạn và gửi đến {employer}.
 - ✓ A page that is not there: Trang này không tồn tại hoặc tài khoản của bạn không có quyền xem.
 
-App notes are the weak kind: of 18 whole notes from a fresh agent, 6 passed. What was marked: a word that the screen or the logic already gives, a thing said twice, a loose word, a word with two readings, a weak word for a must, "bên kia" for a party that has a name. Write an app note last, and do the second read of step 5 on each sentence.
+Short app texts that won against the text they replaced, or that passed whole from a fresh agent:
+
+- ✓ Status chip: Chưa kiểm tra. Chưa đối chiếu.
+- ✓ Toolbar, after a pick: Đã chọn 3 tệp
+- ✓ Title of an error page: Bạn không có quyền xem dự án này
+- ✓ Error line: Không có kết nối. Vui lòng kiểm tra mạng.
+- ✓ A filter finds nothing: Không có kết quả phù hợp. Không có tin phù hợp với bộ lọc đã chọn.
+- ✓ Hint beside "Hủy": Nội dung đã nhập sẽ được lưu thành bản nháp khi đóng.
+- ✓ Error under a file field: Dòng 7 chưa có số điện thoại, chưa có đường dẫn nào được tạo. Vui lòng sửa hoặc xóa dòng 7 rồi tải file lên lại.
+- ✓ Body of the dialog "Xóa tài khoản phụ {name}?": Sau khi xác nhận, {name} sẽ không thể đăng nhập nữa. Các tác vụ {name} đang xử lý sẽ được chuyển cho tài khoản chính. Tin và hồ sơ của đối tác không bị ảnh hưởng.
+- ✓ After "Gửi bảng kê": Đã gửi bảng kê đến đối tác đăng tin. Kết quả đối chiếu sẽ hiển thị trên trang "Bảng kê".
+
+Before those verdicts were in the file, app notes were the weak kind: of 18 whole notes from a fresh agent, 6 passed. What was marked: a word that the screen or the logic already gives, a thing said twice, a loose word, a word with two readings, a weak word for a must, "bên kia" for a party that has a name. Write an app note last, and do the second read of step 5 on each sentence. After the verdicts above were added, 10 of 10 short app texts passed.
+
+### Names of UI parts
+
+A list of the parts of a design system, read by designers and developers. The words for the kinds of part come from the word list of the project.
+
+- ✓ Hộp thoại tin đã thay đổi ✗ Hộp tin đã thay đổi
+- Both passed: Thẻ đăng ký của bạn; Thẻ "Đăng ký của bạn" (Judge: it depends on the context. In a requirement either works; UI copy may differ.)
+- No pick: "Tab của tin" or "Thẻ chuyển phần của tin" (Judge: this needs consistency, so the word comes from the glossary. The judge then chose "Tab" for that project.)
+
+### When you review old text
+
+From use, not judged, but for the first line:
+
+- A fix of a kind that the judge picked is a gain, also when it makes the text longer.
+- Read the word list and the glossary of the project before the first fix. A fix that breaks the word of the project is not a fix.
+- The same English, or the same thing, gets the same Vietnamese in every string. Look at the strings beside it before you change one. In the second product, two agents gave two names to one menu.
+- Search the tests for the old text before you change it.
+- A fix that is only taste (no wrong reading, no English shape, no listed word) is not judged yet as worth its cost: 86 such fixes changed 41 test files.
+
+Nine fixes from a fresh agent that the judge passed (texts of the second product):
+
+- ✗ Bạn không mở được lượt chạy của dự án này. ✓ Bạn không có quyền mở lượt chạy của dự án này.
+- ✗ Đã bắt đầu kiểm; kết quả hiện trên thẻ của tệp trong Thư viện ✓ Đã bắt đầu kiểm tra. Kết quả sẽ hiển thị trên thẻ của tệp trong Thư viện.
+- ✗ 2 ảnh đã chọn ✓ Đã chọn 2 ảnh
+- ✗ Chưa gửi: lượt chạy này đang bận. Hãy gửi lại khi nó xong. ✓ Chưa gửi được. Trợ lý đang trả lời trong lượt chạy này. Vui lòng gửi lại khi trợ lý trả lời xong.
+- ✗ Thẻ công cụ bị lỗi nói lý do trong ghi chú (i). ✓ Thẻ công cụ bị lỗi sẽ hiển thị lý do trong ghi chú (i).
+- ✗ Video này dài hơn 20 phút. Hãy mang video ngắn hơn. ✓ Video này dài hơn 20 phút. Vui lòng chọn video ngắn hơn.
+- ✗ Bạn không kiểm được tệp của dự án này. ✓ Bạn không có quyền kiểm tra tệp của dự án này.
+- ✗ Các lượt chạy hiện ở đây khi trợ lý làm việc trong một dự án. ✓ Lượt chạy sẽ hiển thị ở đây khi trợ lý làm việc trong dự án.
+- ✗ Bước trước chưa bắt đầu. Thẻ này tự chạy khi bước đó bắt đầu. ✓ Bước trước chưa bắt đầu. Thẻ này sẽ tự động chạy khi bước trước bắt đầu.
 
 ### Public pages
 
@@ -341,11 +419,16 @@ Do not treat these as habits.
 - "link" or "đường dẫn" in app copy. "copy" or "sao chép" in a spec.
 - Commit subjects. The judge said they are not important.
 - Text for other fields than software and recruitment.
+- A thing that "states": "nêu lý do"?
+- A time window against a clock time: the judge named the problem, not the words.
+- Word-for-word phrases from English, such as "Hãy mang ..." for "Bring ...", "đăng nhập là" for "signed in as", "giờ là" for "is now". Agents marked 21 of them in the second product. Only "nói" was judged.
 
 ## Use it in your project
 
 - The words of the product win over this file: its glossary, its role names, its form of address ("bạn", "quý khách", "quý đơn vị"), the copy it already has.
+- Keep a word list for each kind of text, with the style choices of that kind. Start from `words.md` in this repo: copy it into your project and change the rows. A word in your list wins over the usual word. When no list has the word, ask a person of the team; do not use one word in one place and another word in the next.
 - One judge formed these habits. Another team can judge another way. When a native reader of your team marks a text that was written with this file, keep the text and the words of the reader, and change the habit in your copy.
 - To add a habit: write candidates that differ in one choice. Show them to a native reader with no mark of which is which. Record the pick and the reason. Then write the habit with those sentences. Give each item enough context to write from: a lone sentence from the middle of a spec is a bad item.
+- To test reviewing: give a fresh agent this file, your word list and a set of old strings, some good and some bad. Count the good ones it changed and the bad ones it left.
 - To test the whole file: give a fresh agent only this file and briefs of facts in English. Let the native reader rate each passage: pass, small fix, or fail. The bar that the project version met: of 10 new passages, 8 or more pass and none fails.
 - Do not add a habit that no judged sentence backs. Put it under "Not judged yet".
