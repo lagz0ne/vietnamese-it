@@ -24,11 +24,13 @@ Bản STE-VI vẫn có tại commit `f0fc2de`.
 | 8   | Mỗi câu chỉ có một cách hiểu                 | "đối tác vừa được tạo", không viết "đối tác mới"                   |
 | 9   | Gọi tên các bên, không dùng "bên kia"        | Đánh giá chỉ được hiển thị khi bạn và đối tác đều đã gửi.          |
 
-Toàn bộ nội dung nằm trong [SKILL.md](SKILL.md) (tiếng Anh, cho tác tử AI đọc): năm bước viết, chín thói quen kèm câu bị loại và câu được chọn, ví dụ theo từng loại văn bản.
+Toàn bộ nội dung nằm trong [SKILL.md](SKILL.md) (tiếng Anh, cho tác tử AI đọc): năm bước viết, chín thói quen kèm câu bị loại và câu được chọn, ví dụ theo từng loại văn bản. File [words.md](words.md) là danh sách từ theo từng loại văn bản, mỗi dự án sẽ sửa lại theo từ của mình.
 
 ## Cách kiểm tra
 
-Một người bản ngữ, product owner của một nền tảng tuyển dụng, đã chấm 11 đợt, từng câu một. Có hai loại bài: chọn một trong các phương án không ghi nguồn, và chấm cả đoạn do một tác tử AI viết khi chỉ được đọc SKILL.md. Ở đợt cuối, 9 trên 10 đoạn mới đạt và không có đoạn nào bị loại.
+Một người bản ngữ, product owner của một nền tảng tuyển dụng, đã chấm 13 đợt, từng câu một. Có hai loại bài: chọn một trong các phương án không ghi nguồn, và chấm cả đoạn do một tác tử AI viết khi chỉ được đọc SKILL.md. Ở đợt kiểm tra chín thói quen, 9 trên 10 đoạn mới đạt và không có đoạn nào bị loại.
+
+Sau đó, skill được dùng để sửa 186 câu trong app của một sản phẩm khác và 49 tên thành phần giao diện. Người chấm xem 14 câu đã sửa, không biết câu nào cũ, câu nào mới: câu mới được chọn 10 lần, câu cũ không được chọn lần nào. Các nhận xét đó đã được đưa vào SKILL.md. Ở đợt kiểm tra tiếp theo, cả 10 câu mới trong app đều đạt. Khi rà soát 20 câu cũ, tác tử không sửa câu nào trong 10 câu đã ổn. Trong 10 câu được sửa, 9 câu đạt.
 
 Bản trong repo này đã bỏ tên sản phẩm và tên người. Bản này chưa được chấm lại.
 
@@ -40,7 +42,7 @@ Claude Code, cho mọi dự án:
 git clone https://github.com/lagz0ne/vietnamese-it ~/.claude/skills/vietnamese-it
 ```
 
-Claude Code, cho một dự án: sao chép `SKILL.md` vào `.claude/skills/vietnamese-it/` của dự án.
+Claude Code, cho một dự án: sao chép `SKILL.md` và `words.md` vào `.claude/skills/vietnamese-it/` của dự án.
 
 Tác tử AI khác: cho tác tử đọc `SKILL.md` trước khi viết tiếng Việt.
 
